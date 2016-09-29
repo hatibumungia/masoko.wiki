@@ -1,0 +1,1 @@
+ni System ambayo itawasaidi watu woye wenye nitaji midogo na biashara ndogondogo kuweza kutangaza biashara zao na kutumia mfumo wa computer na technologia kufikia malengo yao katika maendele ya kuinua uchumi wa taifa 
